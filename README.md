@@ -1,3 +1,5 @@
+[!ClickGUI](clickgui.jpg)
+
 # Ruhama
 
 A client-side mod for Minecraft **1.12.2**, Forge **14.23.5.2864**, and **Java 8**. Put `ruhama-0.7-reconstruction.jar` in your Forge instance's `mods` folder. Press **Right Shift** to open the module menu (`ClickGui`) by default.
