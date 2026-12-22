@@ -1,4 +1,4 @@
-[!ClickGUI](clickgui.jpg)
+![ClickGUI](clickgui.jpg)
 
 # Ruhama
 
